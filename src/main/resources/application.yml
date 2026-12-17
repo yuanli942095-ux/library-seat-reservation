@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  profiles:
+    active: mysql
+  application:
+    name: library-course
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: Asia/Shanghai
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+
+library:
+  jwt-secret: library-course-demo-secret-key-2026-change-me
+  jwt-expire-hours: 12
+  check-in-grace-minutes: 15
+  leave-grace-minutes: 15
+  violation-ban-threshold: 3
+  ban-days: 7
+  borrow-days: 30
+  max-borrow: 3
+  max-reserve-hours: 4
